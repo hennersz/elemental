@@ -31,7 +31,7 @@ lib;
       wl-clipboard
       gnomeExtensions.tailscale-qs
       zoom-us
-      logseq
+      (logseq.override { nodejs-slim = nodejs-slim_24; })
       regctl
     ];
 
